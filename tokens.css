@@ -1,0 +1,51 @@
+/* FREYA NAILS AND BEAUTY — design tokens. Soft blush, mauve + warm gold. Elegant nail & beauty salon, Cammeray.
+   Palette: ivory/blush base + mauve rose accent + warm gold highlight.
+   Distinct from all prior builds: IPOH (dark/masculine), Swimaster (aqua), PT (rose/dark), Fencing (earth).
+   This build = light, airy, feminine, refined. */
+:root {
+  /* palette — blush & mauve */
+  --ivory:       #FDFAF7;   /* warm white ground */
+  --ivory-2:     #F7F2ED;   /* section light alt */
+  --blush:       #F3E8E2;   /* soft peach-blush */
+  --blush-2:     #EAD8D0;   /* deeper blush */
+  --blush-3:     #E2CBCC;   /* card blush tint */
+  --paper:       #FFFFFF;
+  --mauve:       #B87490;   /* signature mauve/rose */
+  --mauve-deep:  #9A5572;   /* deep mauve */
+  --mauve-soft:  #EDD5E0;   /* pale mauve wash */
+  --gold:        #C9965C;   /* warm gold accent */
+  --gold-light:  #DEBF94;   /* light gold */
+  --charcoal:    #2A1B1E;   /* near-black */
+  --ink:         #3A2526;   /* body text */
+  --ink-soft:    #7C6065;   /* muted text */
+  --ink-faint:   #AA9095;   /* very muted */
+  --line:        rgba(184,116,144,.12);
+  --line-light:  rgba(58,37,38,.08);
+  --line-soft:   rgba(58,37,38,.05);
+
+  /* type — elegant serif display + clean modern sans body */
+  --f-display: "Cormorant Garamond", "Georgia", serif;
+  --f-body:    "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --t-hero:  clamp(3.4rem, 9vw, 7rem);
+  --t-h2:    clamp(2rem, 4.5vw, 3.4rem);
+  --t-h3:    clamp(1.2rem, 1.8vw, 1.55rem);
+  --t-body:  1.05rem;
+  --t-kicker:.70rem;
+
+  /* spacing */
+  --s-2:.5rem; --s-3:.85rem; --s-4:1.4rem; --s-5:2.2rem; --s-6:3.4rem; --s-7:clamp(4rem,9vw,7.5rem);
+  --maxw:1180px;
+
+  /* radii — soft, rounded */
+  --r-sm:8px; --r-md:16px; --r-lg:26px; --r-pill:999px;
+
+  /* shadows — soft, airy */
+  --shadow-soft: 0 20px 56px -24px rgba(42,27,30,.14);
+  --shadow-card: 0 6px 24px -10px rgba(42,27,30,.09);
+  --shadow-lift: 0 12px 40px -16px rgba(184,116,144,.22);
+
+  /* motion */
+  --dur:.5s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
